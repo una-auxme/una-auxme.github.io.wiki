@@ -71,8 +71,8 @@ The following table shows an explanation for each part of the file:
 |img_src|_path-to-img_|Path to the image file, beginning at `/assets` (e.g. `/assets/trommer/my_awesome_topic.png`)|yes|
 |additional_info|_path-to-file_ or _link_| Path to an additional file inside the `/assets` folder or a link|yes|
 |title|_topic-title_|Title of your topic|no|
-|tags|["sb", "sm", "fm", "pm", "ba", "ma"]|Tags of your topic, multiple can be selected (see [here](#topic-tags))|yes|
-|data|_YYYY-MM-DD_|Date where the topic as been posted (in the format Year-Month-Day|no|
+|tags|["sb", "sm", "fm", "pm", "ba", "ma"]|Tags of your topic, multiple can be selected (see [here](#topic-tags))|no|
+|data|_YYYY-MM-DD_|Date when the topic has been posted (in the format Year-Month-Day|no|
 
 #### Topic tags
 
