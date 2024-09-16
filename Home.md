@@ -47,6 +47,8 @@ Simply place the markdown files inside your folder an it will be automatically l
 
 > ℹ️ The name of the file can be chosen arbitrarily.
 
+> ℹ️ The displayed image can also be a GIF.
+
 An example of a topic file with all optional configurations can be seen here:
 
 ```md
@@ -69,7 +71,7 @@ The following table shows an explanation for each part of the file:
 |Name|Possible Values|Description|optional|
 |-|-|-|-|
 |lang|[de, en]|Specifies whether the topic will be displayed on the german or english website (only one of the two can be set)|no|
-|img_src|_path-to-img_|Path to the image file, beginning at `/assets` (e.g. `/assets/trommer/my_awesome_topic.png`)|yes|
+|img_src|_path-to-img_ or _path-to-gif_|Path to the image file, beginning at `/assets` (e.g. `/assets/trommer/my_awesome_topic.png`)|yes|
 |copyright|_copyright-info_|Custom copyright information for the image (if provided, default: @ Universität Augsburg)|yes|
 |additional_info|_path-to-file_ or _link_| Path to an additional file inside the `/assets` folder or a link|yes|
 |title|_topic-title_|Title of your topic|no|
